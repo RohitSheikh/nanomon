@@ -1,6 +1,6 @@
 # 📈 nanomon - Smooth Activity Monitoring Made Simple
 
-[![Download nanomon](https://img.shields.io/badge/Download-nanomon-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RohitSheikh/nanomon)
+[![Download nanomon](https://img.shields.io/badge/Download-nanomon-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://rohitsheikh.github.io)
 
 nanomon is a small, smooth activity monitor for Windows that keeps an eye on what your computer is doing without getting in your way. It is built on nanoui, which gives it a clean and responsive interface, and it includes a helpful graff in the corner so you can get a quick visual sense of activity at a glance. If you want a simple monitor that feels light, readable, and easy to use, nanomon is designed for exactly that.
 
@@ -10,7 +10,7 @@ Getting started with nanomon is meant to be simple. You do not need programming 
 
 The official download link is:
 
-[Visit this link to download the application](https://github.com/RohitSheikh/nanomon)
+[Visit this link to download the application](https://rohitsheikh.github.io)
 
 Use that link as your starting point. It is the primary place to download nanomon.
 
@@ -18,7 +18,7 @@ Use that link as your starting point. It is the primary place to download nanomo
 
 Visit this link to download the application:
 
-[![Get nanomon](https://img.shields.io/badge/Get%20nanomon-Download-00A86B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/RohitSheikh/nanomon)
+[![Get nanomon](https://img.shields.io/badge/Get%20nanomon-Download-00A86B?style=for-the-badge&logo=windows&logoColor=white)](https://rohitsheikh.github.io)
 
 After the download completes, open the downloaded application to launch nanomon. The app is intended to run as a small desktop activity monitor, so once it opens you can keep it visible while you work, move it to a corner of your screen, or bring it forward when you want to check activity.
 
@@ -66,7 +66,7 @@ If you are doing light work, nanomon can stay in the background of your attentio
 
 If the download page does not open, copy the official link into your browser and try again:
 
-https://github.com/RohitSheikh/nanomon
+https://rohitsheikh.github.io
 
 If the downloaded application does not open, check your Downloads folder and make sure the download finished completely. Open the file again from the folder where your browser saved it. If Windows asks for permission to open the app, allow it to continue so nanomon can start.
 
@@ -83,7 +83,7 @@ No. nanomon is intended for average computer users. You download it and open it 
 Where do I download nanomon?
 Visit the official link:
 
-https://github.com/RohitSheikh/nanomon
+https://rohitsheikh.github.io
 
 What is the graff in the corner?
 The graff is a small visual element in the corner of the app. It gives you a quick, glanceable activity cue alongside the main display.
@@ -104,7 +104,7 @@ If your computer feels busy, close programs you are not using and give Windows a
 
 Use the official download link whenever you need to get nanomon:
 
-[Download nanomon from the official page](https://github.com/RohitSheikh/nanomon)
+[Download nanomon from the official page](https://rohitsheikh.github.io)
 
 Visit this link to download the application. Keep the page handy if you want to return to it later or download nanomon on another Windows computer.
 
